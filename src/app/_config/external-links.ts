@@ -62,7 +62,7 @@ export const EXTERNAL_LINKS = {
   DOCKERHUB_ORG: 'https://hub.docker.com/u/dnaevolutions',
 
   /** Official Maven/artifact repository. */
-  ARTIFACT_REPO: 'https://nexus.dna-evolutions.net/',
+  ARTIFACT_REPO: 'https://repo.dna-evolutions.com/releases',
 
   /** Official JavaDocs. */
   JAVADOC: 'https://public.javadoc.dna-evolutions.com',

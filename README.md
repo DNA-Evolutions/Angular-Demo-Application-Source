@@ -285,7 +285,7 @@ touroptimizer-angular-demo/
 
 - [TourOptimizer Docker repository](https://github.com/DNA-Evolutions/Docker-REST-TourOptimizer)
 - [Java REST client examples](https://github.com/DNA-Evolutions/Java-REST-Client-Examples)
-- [DNA Nexus repository](https://nexus.dna-evolutions.net)
+- [DNA Maven repository](https://repo.dna-evolutions.com/releases)
 
 ### Evaluation license
 
