@@ -91,7 +91,7 @@ Docker is the fastest way to get started — no Node.js or Angular CLI installat
 docker run -d --rm --name jopt-touroptimizer \
   -p 8081:8081 \
   -e SPRING_PROFILES_ACTIVE=cors \
-  dnaevolutions/jopt_touroptimizer:latest
+  dnaevolutions/jopt_touroptimizer:2.1.0
 ```
 
 The `cors` profile is required so the browser can reach the optimizer from the demo app.
@@ -127,7 +127,7 @@ docker network create jopt-network
 docker run -d --rm --name jopt-touroptimizer \
   --network jopt-network \
   -e SPRING_PROFILES_ACTIVE=cors \
-  dnaevolutions/jopt_touroptimizer:latest
+  dnaevolutions/jopt_touroptimizer:2.1.0
 
 docker run -d --rm \
   --name jopt-demo \
