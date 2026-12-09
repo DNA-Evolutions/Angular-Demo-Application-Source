@@ -2,9 +2,12 @@ import { NgModule, ModuleWithProviders, SkipSelf, Optional } from '@angular/core
 import { Configuration } from './configuration';
 import { HttpClient } from '@angular/common/http';
 
+import { AccountService } from './api/account.service';
+import { GeocodeForwardControllerService } from './api/geocodeForwardController.service';
 import { HealthService } from './api/health.service';
 import { JobService } from './api/job.service';
 import { OptimizationService } from './api/optimization.service';
+import { RoutingForwardControllerService } from './api/routingForwardController.service';
 import { StreamService } from './api/stream.service';
 
 @NgModule({

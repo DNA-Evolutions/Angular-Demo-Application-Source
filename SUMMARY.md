@@ -24,7 +24,7 @@ An Angular demo application for **DNA Evolutions' JOpt.TourOptimizer** - a tour 
 | nginx (Docker) | 1.27.4-alpine |
 
 **App version:** 3.0.0-alpine
-**TourOptimizer spec version:** 1.3.5-SNAPSHOT
+**TourOptimizer spec version:** 2.1.0
 
 ## Project Structure
 
@@ -97,7 +97,7 @@ npm run generate:api
 1. **Load example data** via `LoadExampleDataService` (APP_INITIALIZER)
 2. **Configure** nodes and resources on the Leaflet map
 3. **Run optimization** via `OptimizationWrapperService`:
-   - Health check (`GET /actuator/health`)
+   - Health check (`GET /api/v1/health`)
    - Start run (`POST /api/v1/runs`) -> returns `runId`
    - Subscribe to progress via SSE (`EventSource` on `/api/v1/runs/{runId}/stream/progress`)
    - Wait for result (`GET /api/v1/runs/{runId}/result`)

@@ -1,9 +1,15 @@
+export * from './account.service';
+import { AccountService } from './account.service';
+export * from './geocodeForwardController.service';
+import { GeocodeForwardControllerService } from './geocodeForwardController.service';
 export * from './health.service';
 import { HealthService } from './health.service';
 export * from './job.service';
 import { JobService } from './job.service';
 export * from './optimization.service';
 import { OptimizationService } from './optimization.service';
+export * from './routingForwardController.service';
+import { RoutingForwardControllerService } from './routingForwardController.service';
 export * from './stream.service';
 import { StreamService } from './stream.service';
-export const APIS = [HealthService, JobService, OptimizationService, StreamService];
+export const APIS = [AccountService, GeocodeForwardControllerService, HealthService, JobService, OptimizationService, RoutingForwardControllerService, StreamService];

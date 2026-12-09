@@ -62,9 +62,11 @@ title="Tutorial — How to use the Demo Application" alt="Tutorial — How to us
 | nginx (Docker runtime) | 1.27.4-alpine |
 
 **App version:** 3.0.0-alpine  
-**Compatible with TourOptimizer spec:** 1.3.5-SNAPSHOT or higher
+**Compatible with TourOptimizer spec:** 2.1.0 or higher
 
 ### Changelog
+
+**December 2026:** API client regenerated from the TourOptimizer 2.1.0 spec. The precoded examples use the signed public evaluation license. Compatible with TourOptimizer 2.1.0+.
 
 **April 2026:** Updated to Angular 21.2. Compatible with TourOptimizer 1.3.5+.
 
@@ -194,8 +196,8 @@ Download the cleaned spec from your running TourOptimizer:
 curl http://localhost:8081/v3/api-docs -o ../openapi/touroptimizer_spec.json
 ```
 
-Or use the pre-cleaned version from GitHub:
-[Java-REST-Client-Examples — touroptimizer_spec_cleaned.json](https://github.com/DNA-Evolutions/Java-REST-Client-Examples/tree/master/src/main/resources/swagger/touroptimizer/spec/touroptimizer_spec_cleaned.json)
+Or use the published spec from GitHub:
+[Java-REST-Client-Examples: touroptimizer_spec.json](https://github.com/DNA-Evolutions/Java-REST-Client-Examples/blob/master/src/main/resources/swagger/touroptimizer/spec/touroptimizer_spec.json)
 
 Save it as `touroptimizer_spec.json` in a folder called `openapi` **next to** (not inside) the project directory:
 
@@ -263,7 +265,7 @@ touroptimizer-angular-demo/
 │       ├── api/
 │       │   ├── optimization.service.ts   # Optimization API calls
 │       │   └── stream.service.ts         # SSE streaming API
-│       └── model/                        # ~150 TypeScript model interfaces
+│       └── model/                        # ~240 TypeScript model interfaces
 ├── Dockerfile                            # Multi-stage: node build → nginx serve
 ├── angular.json                          # Angular CLI config (dev port: 5000)
 └── package.json
@@ -288,6 +290,8 @@ touroptimizer-angular-demo/
 - [DNA Maven repository](https://repo.dna-evolutions.com/releases)
 
 ### Evaluation license
+
+The precoded examples carry the signed public evaluation license. It allows up to 20 elements per optimization and is valid until 2028-12-31.
 
 Get an extended free license designed for small businesses and customers evaluating the product:  
 [DNA Evolutions Portal](https://www.dna-evolutions.com/portal) *(sign-in required)*
