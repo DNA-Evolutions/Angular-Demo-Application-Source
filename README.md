@@ -61,7 +61,7 @@ title="Tutorial — How to use the Demo Application" alt="Tutorial — How to us
 | Node (Docker build) | 22.12-alpine |
 | nginx (Docker runtime) | 1.27.4-alpine |
 
-**App version:** 3.0.0-alpine  
+**App version:** 3.1.0-alpine  
 **Compatible with TourOptimizer spec:** 2.1.0 or higher
 
 ### Changelog

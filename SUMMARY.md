@@ -23,7 +23,7 @@ An Angular demo application for **DNA Evolutions' JOpt.TourOptimizer** - a tour 
 | Node (Docker) | 22.12-alpine |
 | nginx (Docker) | 1.27.4-alpine |
 
-**App version:** 3.0.0-alpine
+**App version:** 3.1.0-alpine
 **TourOptimizer spec version:** 2.1.0
 
 ## Project Structure
