@@ -61,7 +61,7 @@ title="Tutorial — How to use the Demo Application" alt="Tutorial — How to us
 | Node (Docker build) | 22.12-alpine |
 | nginx (Docker runtime) | 1.27.4-alpine |
 
-**App version:** 3.1.0-alpine  
+**App version:** 3.1.1-alpine  
 **Compatible with TourOptimizer spec:** 2.1.0 or higher
 
 ### Changelog
@@ -281,7 +281,7 @@ touroptimizer-angular-demo/
 - [Getting started](https://www.dna-evolutions.com/docs/getting-started)
 - [Special features overview](https://dna-evolutions.com/docs/learn-and-explore/special/special_features)
 - [Interactive API testing](https://dna-evolutions.com/api/)
-- [Official JavaDocs](https://public.javadoc.dna-evolutions.com)
+- [Official JavaDocs](https://www.dna-evolutions.com/javadoc/)
 
 ### Code and registry
 
