@@ -150,6 +150,13 @@ export class EventSourceService {
       };
 
       eventSource.onerror = () => {
+        if (hasTransitioned) {
+          // The server ends the stream when the run is finished. Without closing here,
+          // the browser reconnects to a run that no longer exists and gets HTTP 404.
+          eventSource.close();
+          observer.complete();
+          return;
+        }
         retryCount++;
         if (retryCount >= retryLimit) {
           observer.error('Max retry attempts reached.');
