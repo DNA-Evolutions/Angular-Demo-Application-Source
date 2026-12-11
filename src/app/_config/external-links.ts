@@ -65,7 +65,7 @@ export const EXTERNAL_LINKS = {
   ARTIFACT_REPO: 'https://repo.dna-evolutions.com/releases',
 
   /** Official JavaDocs. */
-  JAVADOC: 'https://public.javadoc.dna-evolutions.com',
+  JAVADOC: 'https://www.dna-evolutions.com/javadoc/',
 
   // --- Attribution ---
 
